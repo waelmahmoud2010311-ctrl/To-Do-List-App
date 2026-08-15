@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To Do List Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <div class="app-header">
+            <h1 id="title">My To Do List</h1>
+            <button id="themeToggleBtn" class="theme-btn">🌙 Dark Mode</button>
+        </div>
+
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="Enter Your Task">
+            <button id="taskBtn">Add Task</button>
+        </div>
+
+        <p id="message"></p>
+
+        <div class="sound-settings">
+            <label for="soundSelect"><b>🔔 Choose Alarm Sound:</b></label>
+            <select id="soundSelect">
+                <option value="https://assets.mixkit.co/active_storage/sfx/995/995-preview.mp3">Continuous Bell (جرس متواصل)</option>
+                <option value="https://actions.google.com/sounds/v1/alarms/beep_short.ogg">Digital Beep (ديجيتال سريع)</option>
+                <option value="https://assets.mixkit.co/active_storage/sfx/2869/2869-preview.mp3">Modern Ring (رنة مودرن)</option>
+            </select>
+        </div>
+
+        <div class="global-alarm-control">
+            <button id="stopAlarmBtn" style="display: none;">Stop Active Alarm 🔕</button>
+        </div>
+
+        <div class="filter-section">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="pending">Pending</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+            <button id="clearCompletedBtn" class="clear-btn">Clear Completed 🧹</button>
+        </div>
+
+        <div class="counter-section">
+            Total Tasks : <span id="taskCount">0</span>
+        </div>
+
+        <ul id="taskList"></ul>
+    </div>
+
+    <audio id="alarmSound" src="https://assets.mixkit.co/active_storage/sfx/995/995-preview.mp3" loop preload="auto"></audio>
+    <audio id="successSound" src="https://assets.mixkit.co/active_storage/sfx/1435/1435-preview.mp3" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
